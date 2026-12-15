@@ -1,4 +1,6 @@
 [package]
+# ZNS orchard fork, consumed via zns-orchard-v* git tags.
+# Package and lib name `orchard`.
 name = "orchard"
 version = "0.17.0"
 authors = [
@@ -10,11 +12,12 @@ authors = [
 ]
 edition = "2021"
 rust-version = "1.88"
-description = "The Orchard shielded transaction protocol"
+description = "The Orchard shielded transaction protocol, with outputs built from a caller-provided rseed for ZNS Name Notes (fork of zcash/orchard 0.17.0)"
 license = "MIT OR Apache-2.0"
-repository = "https://github.com/zcash/orchard"
-documentation = "https://docs.rs/orchard"
+repository = "https://github.com/zcashme/orchard"
+documentation = "https://docs.rs/zns-orchard"
 readme = "README.md"
+exclude = ["AGENTS.md", "/book", "/proptest-regressions", "/rust-toolchain.toml"]
 categories = ["cryptography::cryptocurrencies"]
 keywords = ["zcash"]
 
@@ -93,6 +96,7 @@ inferno = { version = "0.11", default-features = false, features = ["multithread
 pprof = { version = "0.15", features = ["criterion", "flamegraph"] }
 
 [lib]
+name = "orchard"
 bench = false
 
 [features]
@@ -101,6 +105,10 @@ std = ["corez/std", "group/wnaf-memuse", "reddsa/std"]
 circuit = ["dep:halo2_gadgets", "dep:halo2_proofs", "dep:tracing", "std"]
 unstable-frost = []
 unstable-voting-circuits = []
+# ZNS extensions (this fork)
+unsafe-zns = []
+
+# Upstream features
 multicore = ["std", "dep:rayon", "halo2_proofs?/multicore"]
 dev-graph = ["halo2_proofs?/dev-graph", "image", "plotters"]
 verifier-fingerprint = ["circuit", "halo2_proofs/unstable-verifier-fingerprint"]
