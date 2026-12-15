@@ -9,12 +9,14 @@ and this project adheres to Rust's notion of
 
 ### Added
 - `orchard::builder::BuildError::{InvalidRandomSeed, InvalidOutputNote}`
-- `unstable-bound-notes` feature flag. The following APIs have been made
-  available behind the `unstable-bound-notes` feature flag, and are not covered
-  by the crate's semver stability guarantees and may change in any future
-  release:
-  - `orchard::builder::Builder::add_output_with_rseed`
-  - `orchard::note::RandomSeedBytes`
+- `orchard::builder::Builder::add_output_with_rseed` and
+  `orchard::note::RandomSeedBytes` (unsafe-zns): build an output from a
+  caller-provided `rseed`, for bound Name Notes.
+- Published to crates.io as `zns-orchard` (the upstream `orchard` name is
+  taken). The lib target is still named `orchard`, so downstream imports are
+  unchanged.
+- `unsafe-zns` feature flag, under which `Builder::add_output_with_rseed` and
+  `note::RandomSeedBytes` are public.
 
 ## [0.17.0] - 2026-12-13
 
