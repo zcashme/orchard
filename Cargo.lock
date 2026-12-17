@@ -1797,49 +1797,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "04744f49eae99ab78e0d5c0b603ab218f515ea8cfe5a456d7629ad883a3b6e7d"
 
 [[package]]
-name = "orchard"
-version = "0.17.0"
-dependencies = [
- "aes",
- "bitvec",
- "blake2b_simd",
- "corez",
- "criterion",
- "ff",
- "fpe",
- "getset",
- "group",
- "halo2_gadgets",
- "halo2_poseidon",
- "halo2_proofs",
- "hex",
- "image 0.25.8",
- "incrementalmerkletree",
- "inferno",
- "lazy_static",
- "memuse",
- "nonempty",
- "pasta_curves",
- "plotters",
- "pprof",
- "proptest",
- "rand 0.10.2",
- "rand_core 0.10.1",
- "rayon",
- "reddsa",
- "serde",
- "shardtree",
- "sinsemilla",
- "subtle",
- "tracing",
- "visibility",
- "zcash_note_encryption",
- "zcash_spec",
- "zeroize",
- "zip32",
-]
-
-[[package]]
 name = "parking_lot_core"
 version = "0.9.8"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -3248,6 +3205,49 @@ name = "zlib-rs"
 version = "0.6.8"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b268e58e7c693d7c271f93ffc4ba3b380412554231c85bf61ca7af91042a4112"
+
+[[package]]
+name = "zns-orchard"
+version = "0.17.0"
+dependencies = [
+ "aes",
+ "bitvec",
+ "blake2b_simd",
+ "corez",
+ "criterion",
+ "ff",
+ "fpe",
+ "getset",
+ "group",
+ "halo2_gadgets",
+ "halo2_poseidon",
+ "halo2_proofs",
+ "hex",
+ "image 0.25.8",
+ "incrementalmerkletree",
+ "inferno",
+ "lazy_static",
+ "memuse",
+ "nonempty",
+ "pasta_curves",
+ "plotters",
+ "pprof",
+ "proptest",
+ "rand 0.10.2",
+ "rand_core 0.10.1",
+ "rayon",
+ "reddsa",
+ "serde",
+ "shardtree",
+ "sinsemilla",
+ "subtle",
+ "tracing",
+ "visibility",
+ "zcash_note_encryption",
+ "zcash_spec",
+ "zeroize",
+ "zip32",
+]
 
 [[package]]
 name = "zune-core"

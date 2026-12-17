@@ -1,7 +1,5 @@
 [package]
-# ZNS orchard fork, consumed via zns-orchard-v* git tags.
-# Package and lib name `orchard`.
-name = "orchard"
+name = "zns-orchard"
 version = "0.17.0"
 authors = [
     "Sean Bowe <ewillbefull@gmail.com>",
